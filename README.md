@@ -1,0 +1,10 @@
+<img width="774" height="221" alt="Знімок екрана 2026-12-08 205531" src="https://github.com/user-attachments/assets/aec3d5a9-209f-4ad8-ac37-c2eef74d1795" />
+<img width="741" height="110" alt="Знімок екрана 2026-12-08 205548" src="https://github.com/user-attachments/assets/b5e9bfa1-b6a6-424d-88ab-34c578ec56ed" />
+<img width="686" height="30" alt="Знімок екрана 2026-12-08 205559" src="https://github.com/user-attachments/assets/f9976b08-68c6-4507-997c-92c888bf03fe" />
+<img width="1356" height="675" alt="Знімок екрана 2026-12-08 205309" src="https://github.com/user-attachments/assets/b5941397-4046-4d13-a25a-b9e783592ab8" />
+<img width="1350" height="669" alt="Знімок екрана 2026-12-08 205325" src="https://github.com/user-attachments/assets/8d7d815c-b7c4-4b1c-a8f7-93c0dc49a61a" />
+<img width="1349" height="672" alt="Знімок екрана 2026-12-08 205339" src="https://github.com/user-attachments/assets/de2e2cf6-53cf-43d5-a068-c1570b88e0d7" />
+<img width="1349" height="668" alt="Знімок екрана 2026-12-08 205349" src="https://github.com/user-attachments/assets/5e0d059c-c3fd-4e08-838b-b6ba0feaafb1" />
+<img width="1347" height="666" alt="Знімок екрана 2026-12-08 205403" src="https://github.com/user-attachments/assets/3299ea7c-7b78-4c1f-b8b7-b84ac52ed018" />
+У ході виконання роботи я навчилася створювати та використовувати структуру даних «черга» (Queue<int>) у середовищі Visual Studio на мові C++/CLI (Windows Forms). На практиці я закріпила принцип її роботи — FIFO («першим прийшов — першим вийшов»): нові числа додаються в кінець черги методом Enqueue(), а видаляються з її початку методом Dequeue().
+Під час розробки програми я реалізувала зручний графічний інтерфейс для роботи з чергою: задання її максимального розміру, покрокове введення цілих чисел через діалогове вікно InputBox, візуальне відображення елементів у списку ListBox, а також перевірку на порожність черги та перевищення ліміту елементів. Відповідно до свого варіанта я написала алгоритм підрахунку кількості двозначних чисел у черзі (з урахуванням як додатних, так і від’ємних значень за допомогою модуля Math::Abs) і виведення результату у вікні MessageBox.
